@@ -1,0 +1,64 @@
+@page "{id:int}"
+@using TaxiPark.Models
+@model TaxiPark.pages.EditModel
+
+@{
+    ViewData["Title"] = "Редактировать водителя";
+}
+
+<h1>Редактировать водителя</h1>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            
+            <input type="hidden" asp-for="Driver.Id" />
+
+            <div class="form-group mb-3">
+                <label asp-for="Driver.FullName" class="control-label">ФИО</label>
+                <input asp-for="Driver.FullName" class="form-control" />
+                <span asp-validation-for="Driver.FullName" class="text-danger"></span>
+            </div>
+            
+            <div class="form-group mb-3">
+                <label asp-for="Driver.PhoneNumber" class="control-label">Телефон</label>
+                <input asp-for="Driver.PhoneNumber" class="form-control" />
+                <span asp-validation-for="Driver.PhoneNumber" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mb-3">
+                <label asp-for="Driver.LicenseNumber" class="control-label">Лицензия</label>
+                <input asp-for="Driver.LicenseNumber" class="form-control" />
+                <span asp-validation-for="Driver.LicenseNumber" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mb-3">
+                <label asp-for="Driver.HireDate" class="control-label">Дата найма</label>
+                <input asp-for="Driver.HireDate" class="form-control" type="datetime-local" />
+                <span asp-validation-for="Driver.HireDate" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mb-3">
+                <label asp-for="Driver.Salary" class="control-label">Зарплата</label>
+                <input asp-for="Driver.Salary" class="form-control" />
+                <span asp-validation-for="Driver.Salary" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mb-3">
+                <label asp-for="Driver.Status" class="control-label">Статус</label>
+                <select asp-for="Driver.Status" class="form-control" asp-items="Html.GetEnumSelectList<DriverStatus>()"></select>
+                <span asp-validation-for="Driver.Status" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <input type="submit" value="Сохранить" class="btn btn-primary" />
+                <a asp-page="./Index" class="btn btn-secondary">Назад</a>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

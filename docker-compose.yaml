@@ -1,0 +1,37 @@
+version: '3.8'
+
+services:
+  db:
+    image: postgres:13-alpine
+    container_name: taxi_park_db
+    environment:
+      POSTGRES_DB: TaxiParkDb
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres123
+    ports:
+      - "5433:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    networks:
+      - taxi_network
+
+  web:
+    build: .
+    container_name: taxi_park_web
+    ports:
+      - "5000:80"
+      - "5001:443"
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ConnectionStrings__DefaultConnection=Host=db;Port=5433;Database=TaxiParkDb;Username=postgres;Password=postgres123
+    depends_on:
+      - db
+    networks:
+      - taxi_network
+
+volumes:
+  postgres_data:
+
+networks:
+  taxi_network:
+    driver: bridge

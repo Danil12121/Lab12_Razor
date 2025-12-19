@@ -1,0 +1,36 @@
+@page
+@model TaxiPark.pages.DetailsModel
+
+@{
+    ViewData["Title"] = "Подробности";
+}
+
+<h1>Подробности</h1>
+
+<div>
+    <h4>Водитель</h4>
+    <hr />
+    <dl class="row">
+        <dt class="col-sm-2">ФИО</dt>
+        <dd class="col-sm-10">@Html.DisplayFor(model => model.Driver.FullName)</dd>
+
+        <dt class="col-sm-2">Телефон</dt>
+        <dd class="col-sm-10">@Html.DisplayFor(model => model.Driver.PhoneNumber)</dd>
+
+        <dt class="col-sm-2">Лицензия</dt>
+        <dd class="col-sm-10">@Html.DisplayFor(model => model.Driver.LicenseNumber)</dd>
+
+        <dt class="col-sm-2">Дата найма</dt>
+        <dd class="col-sm-10">@Html.DisplayFor(model => model.Driver.HireDate)</dd>
+
+        <dt class="col-sm-2">Зарплата</dt>
+        <dd class="col-sm-10">@Html.DisplayFor(model => model.Driver.Salary)</dd>
+
+        <dt class="col-sm-2">Статус</dt>
+        <dd class="col-sm-10">@Html.DisplayFor(model => model.Driver.Status)</dd>
+    </dl>
+</div>
+<div>
+    <a asp-page="./Edit" asp-route-id="@Model.Driver.Id" class="btn btn-warning">Редактировать</a>
+    <a asp-page="./Index" class="btn btn-secondary">Назад к списку</a>
+</div>

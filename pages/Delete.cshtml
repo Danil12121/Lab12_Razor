@@ -1,0 +1,66 @@
+@page "{id:int}"
+@using TaxiPark.Models
+@model TaxiPark.pages.DeleteModel
+
+@{
+    ViewData["Title"] = "Удалить водителя";
+}
+
+<h1>Удалить водителя</h1>
+
+<h3>Вы уверены, что хотите удалить эту запись?</h3>
+<hr />
+<div>
+    <h4>Водитель</h4>
+    
+    <dl class="row">
+        <dt class="col-sm-3">
+            ФИО
+        </dt>
+        <dd class="col-sm-9">
+            @Html.DisplayFor(model => model.Driver.FullName)
+        </dd>
+
+        <dt class="col-sm-3">
+            Телефон
+        </dt>
+        <dd class="col-sm-9">
+            @Html.DisplayFor(model => model.Driver.PhoneNumber)
+        </dd>
+
+        <dt class="col-sm-3">
+            Лицензия
+        </dt>
+        <dd class="col-sm-9">
+            @Html.DisplayFor(model => model.Driver.LicenseNumber)
+        </dd>
+
+        <dt class="col-sm-3">
+            Дата найма
+        </dt>
+        <dd class="col-sm-9">
+            @Html.DisplayFor(model => model.Driver.HireDate)
+        </dd>
+
+        <dt class="col-sm-3">
+            Зарплата
+        </dt>
+        <dd class="col-sm-9">
+            @Html.DisplayFor(model => model.Driver.Salary)
+        </dd>
+
+        <dt class="col-sm-3">
+            Статус
+        </dt>
+        <dd class="col-sm-9">
+            @Html.DisplayFor(model => model.Driver.Status)
+        </dd>
+    </dl>
+    
+    <form method="post" asp-route-id="@Model.Driver.Id">
+        <input type="hidden" asp-for="Driver.Id" />
+        
+        <input type="submit" value="Удалить" class="btn btn-danger" /> 
+        <a asp-page="./Index" class="btn btn-secondary">Назад</a>
+    </form>
+</div>

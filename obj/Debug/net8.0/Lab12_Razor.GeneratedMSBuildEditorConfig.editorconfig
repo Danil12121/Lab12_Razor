@@ -1,0 +1,43 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = Lab12_Razor
+build_property.RootNamespace = Lab12_Razor
+build_property.ProjectDir = /home/danil/CSharpProjects/Lab12_Razor/
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = /home/danil/CSharpProjects/Lab12_Razor
+build_property._RazorSourceGeneratorDebug = 
+
+[/home/danil/CSharpProjects/Lab12_Razor/pages/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = cGFnZXMvQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/home/danil/CSharpProjects/Lab12_Razor/pages/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = cGFnZXMvRGVsZXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[/home/danil/CSharpProjects/Lab12_Razor/pages/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = cGFnZXMvRGV0YWlscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/home/danil/CSharpProjects/Lab12_Razor/pages/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = cGFnZXMvRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[/home/danil/CSharpProjects/Lab12_Razor/pages/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = cGFnZXMvSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[/home/danil/CSharpProjects/Lab12_Razor/pages/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = cGFnZXMvX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
